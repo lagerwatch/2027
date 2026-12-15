@@ -1,0 +1,12 @@
+Group: Lager Visit Berlin/Brandenburg
+Title: 8 Mar 2027 · Eisenhüttenstadt
+Date: 2027-03-08
+
+Test
+
+First paragraph of the report. Write normally; a blank line starts a new paragraph.
+
+Second paragraph. You can mark a footnote like this⟦1⟧ .
+
+Notes:
+1. https://example.org/the-source-for-footnote-one
