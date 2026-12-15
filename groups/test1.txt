@@ -1,5 +1,5 @@
 Group: Lager Visit Berlin/Brandenburg
-Title: 8 Jan 2027 · Eisenhüttenstadt
+Title: 8 Jan 2027 · Eisenhüttenstadt (Test)
 Date: 2027-01-08
 
 First paragraph of the report. Write normally; a blank line starts a new paragraph.
