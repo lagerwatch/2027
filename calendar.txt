@@ -1,0 +1,10 @@
+# CALENDAR – one line per event, as plain text. Edit on GitHub (pencil icon) and "Commit changes".
+# Start each line with the date, then write whatever you like. Lines with # are ignored. Past events disappear by themselves.
+# Date can be: 10. January | 10 Jan 2027 | 10.01. | 10.01.2027 | 2027-01-10 (without a year = next time this date comes)
+# Example:  10. January Plenary, in Oranienstraße 5, Berlin, 18:00
+20. December Lager visit Wünsdorf, meeting Ostkreuz 11:00 (TEST)
+28.12. Info evening ANKER-Zentren, Munich, 16:00 (TEST)
+5 Jan 2027 Open meeting Lager Watch, Berlin, 18:30 (TEST)
+10. January Plenary, in Oranienstraße 5, Berlin (TEST)
+17. Januar 2027 Demonstration against camps, Potsdam, more info https://example.org (TEST)
+Feb 3 2027 Bus tour preparation, online (TEST)
