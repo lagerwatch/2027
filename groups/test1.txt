@@ -1,6 +1,6 @@
 Group: Lager Visit Berlin/Brandenburg
-Title: 8 Mar 2026 · Eisenhüttenstadt
-Date: 2026-03-08
+Title: 8 Jan 2027 · Eisenhüttenstadt
+Date: 2027-01-08
 
 First paragraph of the report. Write normally; a blank line starts a new paragraph.
 
